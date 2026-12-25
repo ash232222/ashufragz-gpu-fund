@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a10">
+  <meta name="description" content="Support ASHIQ's GPU upgrade and gaming creator journey.">
+  <title>ASHIQ GPU FUND — Help Me Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav wrap">
+    <a class="brand" href="#top"><img src="assets/ashiq-logo.webp" alt="ASHIQ logo"><span>ASHIQ<span class="red">.</span></span></a>
+    <a class="nav-link" href="#support">SUPPORT THE UPGRADE <span>↗</span></a>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> COMMUNITY GPU FUND</div>
+        <h1>HELP ME<br><span>LEVEL UP.</span></h1>
+        <p class="lead">One upgrade. More frames. Better content.<br>Help me take the next step in my gaming journey.</p>
+        <a class="primary-btn" href="#support">BACK THE UPGRADE <span>↘</span></a>
+        <p class="small-note">Every contribution is appreciated. No pressure, ever.</p>
+      </div>
+      <div class="hero-art"><div class="art-glow"></div><img src="assets/ashiq-logo.webp" alt="ASHIQ creator illustration"></div>
+    </section>
+    <section class="fund wrap">
+      <div class="section-kicker">THE MISSION</div>
+      <div class="fund-head"><div><h2>GPU UPGRADE FUND</h2><p>Help improve the setup behind the videos.</p></div><div class="target">GOAL <strong>₹30,000</strong></div></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-meta"><strong id="raisedText">₹0 raised</strong><span id="percentText">0% funded</span><span>₹30,000 goal</span></div>
+      <p class="progress-disclaimer">Progress is updated manually by the creator; payments are not automatically tracked by this page.</p>
+    </section>
+    <section class="support wrap" id="support">
+      <div class="section-kicker">CHOOSE YOUR WAY</div>
+      <h2>SUPPORT THE<br><span>UPGRADE.</span></h2>
+      <div class="pay-grid">
+        <article class="pay-card">
+          <div class="pay-top"><span class="pay-icon">₹</span><span class="tag">INDIA</span></div>
+          <h3>UPI PAYMENT</h3><p>Scan the QR code or open your UPI app to contribute.</p>
+          <div class="qr-frame"><img src="assets/upi-qr.png" alt="UPI QR code for ashufragz0@ybl"></div>
+          <div class="upi-id"><span>ashufragz0@ybl</span><button class="copy-btn" id="copyUpi" type="button">COPY</button></div>
+          <label for="amount">Choose an amount</label>
+          <div class="amounts" role="group" aria-label="Donation amount">
+            <button type="button" data-amount="100">₹100</button><button type="button" data-amount="200" class="selected">₹200</button><button type="button" data-amount="500">₹500</button><button type="button" data-amount="1000">₹1,000</button>
+          </div>
+          <a class="pay-btn upi-btn" id="upiPay" href="upi://pay?pa=ashufragz0@ybl&amp;pn=ASHIQ&amp;am=200&amp;cu=INR">PAY WITH UPI <span>↗</span></a>
+          <small>UPI app availability depends on your device.</small>
+        </article>
+        <article class="pay-card paypal-card">
+          <div class="pay-top"><span class="pay-icon paypal-p">P</span><span class="tag">INTERNATIONAL</span></div>
+          <h3>PAYPAL</h3><p>For supporters outside India, scan this PayPal QR code.</p>
+          <div class="qr-frame paypal-frame"><img src="assets/paypal-qr.png" alt="PayPal payment QR code"></div>
+          <div class="paypal-caption"><span class="paypal-dot">P</span> Scan with the PayPal app</div>
+          <div class="paypal-info">Please check the recipient and currency in PayPal before confirming your payment.</div>
+          <small>PayPal QR supplied by the creator.</small>
+        </article>
+      </div>
+      <div class="thanks"><span>✦</span><div><strong>THANK YOU FOR BEING HERE.</strong><p>Watching, sharing, and supporting all mean a lot. You're part of the journey.</p></div></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> ASHIQ</span><span>BUILT WITH THE COMMUNITY <b>♥</b></span></footer>
+  <script src="script.js"></script>
+</body></html>
